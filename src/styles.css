@@ -1,0 +1,33 @@
+:root {
+  color: #f3e7c8;
+  background: #10161f;
+  font-family: 'Trebuchet MS', 'Segoe UI', sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#app {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top, #2d4a5a 0%, #16222d 45%, #0d1118 100%);
+}
+
+canvas {
+  display: block;
+  width: min(100vw, 1280px);
+  height: auto;
+  max-height: 100vh;
+  image-rendering: pixelated;
+}
