@@ -1,5 +1,8 @@
 # Wild Escape
 
+<img width="522" height="867" alt="Screenshot 2026-03-29 at 11 40 08 pm" src="https://github.com/user-attachments/assets/f27c4b55-263a-4666-b1b6-911b090f3c26" />
+
+
 Wild Escape is a browser-first 2D side-scrolling platformer built in Phaser 3. The game is designed around five playable forest animals, Mario-like jump-and-run readability, fair hazard telegraphing, responsive controls, and a web-first runtime that can later be packaged for Android and iOS.
 
 ## Current Status
