@@ -133,4 +133,4 @@ Source-of-truth order:
 
 ## Screenshot
 
-I updated this README for GitHub, but I could not embed the chat-attached screenshot directly because it is not exposed as a local file inside the workspace. Once that image exists in the repo as a normal file, it can be linked here with standard Markdown.
+![Wild Escape gameplay prototype](./screenshots/1.png)
